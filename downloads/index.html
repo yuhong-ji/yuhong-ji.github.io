@@ -6,8 +6,8 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<meta name="version" content="0.6.1" />
-<title>下载拓维织页 0.6.1 · TuoWei科技</title>
+<meta name="version" content="10.0" />
+<title>下载 TuoWei to do 10.0 · TuoWei科技</title>
 <style>
 :root{--bg:#F2EFEC;--ink:#262228;--muted:#8A848A;--accent:#8C748B;--line:rgba(34,28,36,.12)}
 *{box-sizing:border-box}
@@ -24,7 +24,6 @@ p.lead{color:var(--muted);line-height:1.9;max-width:660px;margin:0 0 46px}
 .card p{font-size:13px;color:var(--muted);line-height:1.8;min-height:48px}
 .btn{display:inline-flex;margin-top:16px;padding:10px 18px;border:1px solid var(--ink);border-radius:999px;color:var(--ink);text-decoration:none;font-size:12px;letter-spacing:.1em;transition:.25s}
 .btn:hover{background:var(--ink);color:#fff}
-.btn.wait{border-color:var(--line);color:var(--muted)}
 .notice{margin:-22px 0 44px;padding:14px 18px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:12px;background:rgba(255,255,255,.7);font-size:13px;line-height:1.9;color:var(--ink)}
 .notice strong{font-weight:600}
 footer{text-align:center;padding:30px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
@@ -36,19 +35,17 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:12px;border-t
   <a href="../index.html">TuoWei科技</a>
 </header>
 <main>
-  <h1>下载拓维织页</h1>
-  <p class="lead">0.8.3 修复微软登录 去掉账号授权流程：左侧直接打开 Outlook、日历、To Do、OneNote、Teams，用本机已登录的账号，不需要验证码或 Client ID。0.8.1：按 Microsoft To Do 桌面端 1:1 复刻三栏界面——左侧账号与六个智能视图（我的一天 / 重要 / 计划内 / 已分配给我 / 标记的电子邮件 / 任务）+ 自定义清单，中间彩色标题与空状态插画，右侧建议面板。中文全部重写为自然说法。6 张壁纸按原图显示，<strong>不压缩、不加暗色遮罩</strong>，保留轮换。微软账号改成一键登录：点「登录微软账号」就拿到验证码，按提示在浏览器输入即可，不用注册应用、不用填 Client ID，设置里不再出现权限范围等看不懂的技术字段。登录后自动同步 Outlook 标记邮件、Microsoft To Do 任务和日历会议；不登录也能正常使用本地任务。5.2 MB 单文件 EXE（体积增长来自未压缩的原图），运行需 .NET 8 桌面运行时与 WebView2 运行时。</p>
-  <div class="notice"><strong>下载卡住？</strong>用 <strong>GitHub 直链 ZIP（约 3.7 MB）</strong> 或 <a href="get.html">get.html</a>。全程只走微软官方接口，不使用未授权逆向。壁纸用原始照片，所以体积比上一版大。</div>
+  <h1>下载 TuoWei to do 10.0</h1>
+  <p class="lead">本地待办工作台，按 Microsoft To Do 三栏界面复刻。10.0 内置 llama.cpp 推理引擎，用你放在本地的 GGUF 模型整理重点项：任务可以「添加到重要」，重点项在主栏每个分页都显示，侧栏同步列出；专注拦截由软件自己完成，不调用 Windows 专注助手。六个智能视图、自定义清单、6 张原图壁纸与轮换、动画优化全部保留。左侧五个入口直接打开本机已登录的 Outlook、日历、To Do、OneNote、Teams。</p>
+  <div class="notice"><strong>先把话说清楚：</strong>「标记的电子邮件」和「会议」<strong>不能</strong>像微软 To Do 官方那样自动同步成任务——读邮件必须过微软账号授权，而该授权被组织策略挡住（AADSTS65002），软件里绕不过去。左侧那五个入口是打开本机软件，不是把邮件和会议读进来。GGUF 模型只整理已经进入软件的数据（本地任务、手动导入的条目），变不出 Outlook 的内容。AI 模型文件约 2.1 GB，需单独放在本机并在设置里指定路径；没有模型时，本地任务和重点项照常可用，只是自动整理不启动。</div>
   <div class="grid">
-    <div class="card"><div class="tag">WINDOWS · EXE · 0.8.3</div><h2>原生单文件 EXE</h2><p>5.2 MB，双击即用；To Do 三栏界面、未压缩原图壁纸、微软账号一键登录。</p><a class="btn" href="TwinePage-0.8.3.exe" download="TwinePage-0.8.3.exe">下载 EXE · 5.2 MB</a></div>
-    <div class="card"><div class="tag">网络慢首选 · 3.7 MB</div><h2>ZIP 压缩包</h2><p>解压后就是同一个 EXE，体积更小，更容易下载完成。</p><a class="btn" href="TwinePage-0.8.3.zip" download="TwinePage-0.8.3.zip">下载 ZIP</a></div>
-    <div class="card"><div class="tag">备用直链 · 实测可用</div><h2>GitHub raw · ZIP</h2><p>不走 tuowei.cc.cd，实测能完整下完。</p><a class="btn" href="https://raw.githubusercontent.com/yuhong-ji/yuhong-ji.github.io/main/downloads/TwinePage-0.8.3.zip" target="_blank" rel="noopener">备用下载</a></div>
-    <div class="card"><div class="tag">运行环境</div><h2>.NET 8 桌面运行时</h2><p>若双击提示缺少运行时，安装微软官方 .NET 8 Desktop Runtime 即可；WebView2 运行时 Windows 10/11 通常已预装。</p><a class="btn" href="https://dotnet.microsoft.com/download/dotnet/8.0/runtime" target="_blank" rel="noopener">下载运行时</a></div>
-    <div class="card"><div class="tag">MACOS / IOS / ANDROID</div><h2>暂无对应版本</h2><p>当前只有 Windows 原生版：界面宿主是 Win32 窗口 + WebView2，专注、勿扰、广告请求拦截走的是 Win32 API。这三项在另外三个系统上不存在，移植要重写原生层，不是打包就能出。与其放一个永远点不出安装包的「查看构建状态」，不如直说。</p></div>
+    <div class="card"><div class="tag">WINDOWS · EXE · 10.0</div><h2>原生单文件 EXE</h2><p>31.8 MB，双击即用；已内嵌四套 llama.cpp 指令集库与 6 张原图壁纸。</p><a class="btn" href="TuoWei-to-do-10.0.exe" download="TuoWei-to-do-10.0.exe">下载 EXE · 31.8 MB</a></div>
+    <div class="card"><div class="tag">网络慢首选 · 15.1 MB</div><h2>ZIP 压缩包</h2><p>解压后就是同一个 EXE，体积更小，更容易下载完成。</p><a class="btn" href="TuoWei-to-do-10.0.zip" download="TuoWei-to-do-10.0.zip">下载 ZIP</a></div>
+    <div class="card"><div class="tag">备用直链</div><h2>GitHub raw · ZIP</h2><p>不走 tuowei.cc.cd，仓库同步后可用。</p><a class="btn" href="https://raw.githubusercontent.com/yuhong-ji/yuhong-ji.github.io/main/downloads/TuoWei-to-do-10.0.zip" target="_blank" rel="noopener">备用下载</a></div>
+    <div class="card"><div class="tag">运行环境</div><h2>.NET 10 桌面运行时</h2><p>若双击提示缺少运行时，安装微软官方 .NET 10 Desktop Runtime；WebView2 运行时 Windows 10/11 通常已预装。</p><a class="btn" href="https://dotnet.microsoft.com/download/dotnet/10.0/runtime" target="_blank" rel="noopener">下载运行时</a></div>
+    <div class="card"><div class="tag">MACOS / IOS / ANDROID</div><h2>暂无对应版本</h2><p>当前只有 Windows 原生版：界面宿主是 Win32 窗口 + WebView2，专注拦截和壁纸轮换都走原生层，另外三个系统需重写原生层，不是打包就能出。</p></div>
   </div>
 </main>
-<footer>© 2026 TUOWEI TECHNOLOGY · 拓维织页 TwinePage</footer>
+<footer>© 2026 TUOWEI TECHNOLOGY · TuoWei to do</footer>
 </body>
 </html>
-
-
