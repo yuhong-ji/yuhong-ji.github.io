@@ -37,12 +37,12 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:12px;border-t
 </header>
 <main>
   <h1>下载拓维织页</h1>
-  <p class="lead">0.7.1：在 0.7.0 两栏结构（左侧导航 我的一天 / 重要 / 计划内 / 分配给我 + 自定义清单，中间主内容区，详情右侧滑出）基础上，加入 6 张内嵌壁纸作为软件背景。每次启动、每次切换左侧视图自动轮换一张，顶栏图标可手动换，设置「背景」里有 6 张缩略图、对应视图与说明、自动轮换开关。壁纸压成低饱和底色，保留液态玻璃分层与文字可读性，不读外部文件。任务条简化、拖拽排序、右键菜单、子任务、附图、设置弹窗内的连接器与专注/勿扰全部保留。2.6 MB 单文件 EXE，运行需 .NET 8 桌面运行时与 WebView2 运行时。</p>
-  <div class="notice"><strong>下载卡住？</strong>本站域名传输慢，推荐 <strong>GitHub 直链 ZIP（约 1 MB）</strong> 或 <a href="get.html">get.html</a>。请先取消下载面板里所有转圈的旧任务。</div>
+  <p class="lead">0.8.0：按 Microsoft To Do 桌面端 1:1 复刻三栏界面——左侧账号与六个智能视图（我的一天 / 重要 / 计划内 / 已分配给我 / 标记的电子邮件 / 任务）+ 自定义清单，中间彩色标题与空状态插画，右侧建议面板。中文全部重写为自然说法。6 张壁纸按原图亮度显示、保留轮换，去掉整体压暗，只用局部文字阴影保证可读。通过官方 Microsoft Graph OAuth2 授权同步 Outlook 标记邮件、To Do 任务与日历会议；PowerPoint / PPT 以 OneDrive 链接方式关联并用系统 Office 打开，不伪造内嵌编辑器。壁纸、专注、勿扰、连接器、导入导出全部收进设置。2.7 MB 单文件 EXE，运行需 .NET 8 桌面运行时与 WebView2 运行时。</p>
+  <div class="notice"><strong>微软账号授权：</strong>需要在 Azure 门户自行注册公共客户端应用并填写 Client ID；未授权或未配置时显示真实状态，不提供假开关。全程只走官方接口，不使用未授权逆向。下载卡住请用 <strong>GitHub 直链 ZIP（约 1 MB）</strong> 或 <a href="get.html">get.html</a>。</div>
   <div class="grid">
-    <div class="card"><div class="tag">WINDOWS · EXE · 0.7.1</div><h2>原生单文件 EXE</h2><p>2.6 MB，双击即用；两栏布局、滑出详情、6 张轮换壁纸、拖拽与子任务。</p><a class="btn" href="TwinePage-0.7.1.exe" download="TwinePage-0.7.1.exe">下载 EXE · 2.6 MB</a></div>
-    <div class="card"><div class="tag">网络慢首选 · 约 1 MB</div><h2>ZIP 压缩包</h2><p>解压后就是同一个 EXE，体积最小，最容易下载完成。</p><a class="btn" href="TwinePage-0.7.1.zip" download="TwinePage-0.7.1.zip">下载 ZIP</a></div>
-    <div class="card"><div class="tag">备用直链 · 实测可用</div><h2>GitHub raw · ZIP</h2><p>不走 tuowei.cc.cd，实测能完整下完。</p><a class="btn" href="https://raw.githubusercontent.com/yuhong-ji/yuhong-ji.github.io/main/downloads/TwinePage-0.7.1.zip" target="_blank" rel="noopener">备用下载</a></div>
+    <div class="card"><div class="tag">WINDOWS · EXE · 0.8.0</div><h2>原生单文件 EXE</h2><p>2.7 MB，双击即用；To Do 三栏界面、原图壁纸、Graph 官方授权同步。</p><a class="btn" href="TwinePage-0.8.0.exe" download="TwinePage-0.8.0.exe">下载 EXE · 2.7 MB</a></div>
+    <div class="card"><div class="tag">网络慢首选 · 约 1 MB</div><h2>ZIP 压缩包</h2><p>解压后就是同一个 EXE，体积最小，最容易下载完成。</p><a class="btn" href="TwinePage-0.8.0.zip" download="TwinePage-0.8.0.zip">下载 ZIP</a></div>
+    <div class="card"><div class="tag">备用直链 · 实测可用</div><h2>GitHub raw · ZIP</h2><p>不走 tuowei.cc.cd，实测能完整下完。</p><a class="btn" href="https://raw.githubusercontent.com/yuhong-ji/yuhong-ji.github.io/main/downloads/TwinePage-0.8.0.zip" target="_blank" rel="noopener">备用下载</a></div>
     <div class="card"><div class="tag">运行环境</div><h2>.NET 8 桌面运行时</h2><p>若双击提示缺少运行时，安装微软官方 .NET 8 Desktop Runtime 即可；WebView2 运行时 Windows 10/11 通常已预装。</p><a class="btn" href="https://dotnet.microsoft.com/download/dotnet/8.0/runtime" target="_blank" rel="noopener">下载运行时</a></div>
     <div class="card"><div class="tag">MACOS / IOS / ANDROID</div><h2>暂无对应版本</h2><p>当前只有 Windows 原生版：界面宿主是 Win32 窗口 + WebView2，专注、勿扰、广告请求拦截走的是 Win32 API。这三项在另外三个系统上不存在，移植要重写原生层，不是打包就能出。与其放一个永远点不出安装包的「查看构建状态」，不如直说。</p></div>
   </div>
