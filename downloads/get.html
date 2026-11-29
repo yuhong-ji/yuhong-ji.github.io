@@ -31,7 +31,7 @@ p{color:var(--muted);line-height:1.9;font-size:14px}
     <a class="btn alt" href="TuoWei-to-do-10.0.exe" download="TuoWei-to-do-10.0.exe">本站 EXE · 31.8 MB</a>
   </div>
   <p>运行需 <a href="https://dotnet.microsoft.com/download/dotnet/10.0/runtime" target="_blank" rel="noopener">.NET 10 Desktop Runtime</a> 与 WebView2 运行时（Win10/11 通常已预装）。GGUF 模型文件约 2.1 GB，需单独放在本机并在设置里指定路径；没有模型时本地任务照常可用。</p>
-  <div class="hint"><strong>如实说明：</strong>「标记的电子邮件」和会议需要账号授权才能读进来。内置的是借用 Client ID，个人微软账号常被登录页拒绝；在 portal.azure.com 注册一个「任何组织目录中的账户和个人 Microsoft 账户」类型的应用，把 Client ID 贴进「设置 → 高级用户选项」即可，个人账号无需管理员批准。左侧五个入口只是打开本机已登录的 Outlook、日历、To Do、OneNote、Teams。</div>
+  <div class="hint"><strong>如实说明：</strong>「标记的电子邮件」和会议需要账号授权才能读进来。10.0 对<strong>个人微软账号</strong>默认走 consumers 端点：设置里账号类型选「个人账号」、Client ID 留空，直接点「获取登录验证码并同步」即可，<strong>不用去 Azure 门户注册应用</strong>（个人账号在门户里会报 AADSTS16000，那是门户自身限制）。被拒时界面会显示确切错误码。左侧五个入口只是打开本机已登录的 Outlook、日历、To Do、OneNote、Teams。</div>
 </div>
 </body>
 </html>

@@ -37,7 +37,7 @@ footer{text-align:center;padding:30px;color:var(--muted);font-size:12px;border-t
 <main>
   <h1>下载 TuoWei to do 10.0</h1>
   <p class="lead">本地待办工作台，按 Microsoft To Do 三栏界面复刻。10.0 内置 llama.cpp 推理引擎，用你放在本地的 GGUF 模型整理重点项：任务可以「添加到重要」，重点项在主栏每个分页都显示，侧栏同步列出；专注拦截由软件自己完成，不调用 Windows 专注助手。六个智能视图、自定义清单、6 张原图壁纸与轮换、动画优化全部保留。左侧五个入口直接打开本机已登录的 Outlook、日历、To Do、OneNote、Teams。</p>
-  <div class="notice"><strong>先把话说清楚：</strong>「标记的电子邮件」和「会议」需要微软账号授权才能读进来。软件内置的是一个借用 Client ID，在部分账号（尤其个人微软账号）上会被登录页拒绝；<strong>解决办法是填自己的 Client ID</strong>：在 portal.azure.com → 应用注册，新建时把「受支持的账户类型」选成<strong>「任何组织目录中的账户和个人 Microsoft 账户」</strong>，复制应用程序 ID，粘贴到软件「设置 → 高级用户选项」即可，个人账号不需要任何管理员批准。左侧那五个入口只是打开本机已登录的软件，不读数据。GGUF 模型只整理已经进入软件的数据（本地任务、手动导入的条目），变不出 Outlook 的内容。AI 模型文件约 2.1 GB，需单独放在本机并在设置里指定路径；没有模型时，本地任务和重点项照常可用，只是自动整理不启动。</div>
+  <div class="notice"><strong>先把话说清楚：</strong>「标记的电子邮件」和「会议」需要微软账号授权才能读进来。10.0 已针对<strong>个人微软账号（outlook.com / live.com）默认走 consumers 端点</strong>：打开「设置 → 高级用户选项」，账号类型保持「个人账号」，Client ID 留空，直接点「获取登录验证码并同步」即可，<strong>不需要去 Azure 门户注册应用</strong>（个人账号在门户里会遇到 AADSTS16000，那是门户自身的限制，与本软件无关）。若微软仍拒绝，界面会原样显示错误码，把码发给我们即可定位。左侧那五个入口只是打开本机已登录的软件，不读数据。GGUF 模型只整理已经进入软件的数据（本地任务、手动导入的条目），变不出 Outlook 的内容。AI 模型文件约 2.1 GB，需单独放在本机并在设置里指定路径；没有模型时，本地任务和重点项照常可用，只是自动整理不启动。</div>
   <div class="grid">
     <div class="card"><div class="tag">WINDOWS · EXE · 10.0</div><h2>原生单文件 EXE</h2><p>31.8 MB，双击即用；已内嵌四套 llama.cpp 指令集库与 6 张原图壁纸。</p><a class="btn" href="TuoWei-to-do-10.0.exe" download="TuoWei-to-do-10.0.exe">下载 EXE · 31.8 MB</a></div>
     <div class="card"><div class="tag">网络慢首选 · 15.1 MB</div><h2>ZIP 压缩包</h2><p>解压后就是同一个 EXE，体积更小，更容易下载完成。</p><a class="btn" href="TuoWei-to-do-10.0.zip" download="TuoWei-to-do-10.0.zip">下载 ZIP</a></div>
